@@ -1,1 +1,3 @@
-Welcome to the Workflows wiki!
+Various technical workflows and tutorials
+
+[Blender Video Import Export Image Sequence Every N th frame (frame step)](https://github.com/LasseMunk/Workflows/wiki/Blender---Video-Import---Export-Image-Sequence---Every-N-th-frame-(frame-step))
